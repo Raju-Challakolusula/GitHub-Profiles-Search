@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  transition: 0.3s;
+}
+
+
+.app {
+  max-width: 550px;
+  margin: 40px auto;
+  background: orange;
+  background-image: url("https://th.bing.com/th/id/OIP.NFolOqoutuB6RSXaTuWNvgHaE8?w=224&h=180&c=7&r=0&o=7&cb=ucfimg2&dpr=1.5&pid=1.7&rm=3&ucfimg=1");
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  margin-bottom: 20px;
+
+ 
+}
+
+.search {
+  display: flex;
+  justify-content: center;
+}
+
+.search input {
+  padding: 8px;
+  width: 70%;
+  border-radius: 8px 0 0 8px;
+  border: 1px solid #ccc;
+}
+
+.search button {
+  padding: 8px;
+  border-radius: 0 6px 8px 0;
+}
+
+button {
+  border: none;
+  padding: 8px 12px;
+  margin: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #3498db;
+  color: rgb(158, 20, 123);
+}
+
+.buttons button {
+  background: #2ecc71;
+}
+
+.extra-buttons button {
+  background: red;
+}
+
+.result img {
+  width: 80px;
+}
+
+.forecast-box {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.forecast-day {
+  font-size: 12px;
+}
+
+/* 🌙 Dark Mode */
+.dark {
+  background: #121212;
+  color: white;
+}
+
+.dark .app {
+  background: #1e1e1e;
+}
+
+.theme-btn {
+  float: right;
+  background: #444;
+}
+/* ================= BACKGROUND IMAGE WITH TEXT ================= */
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  background: url("https://images.unsplash.com/photo-1501973801540-537f08ccae7b")
+              center / cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Dark overlay for readability */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: White;
+}
+
+/* Text on background image */
+.hero-text {
+  position: relative;
+  margin-top: 40px;
+  text-align: center;
+  color: #fff;
+  z-index: 2;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+/* Keep weather app above overlay */
+.app {
+  position: relative;
+  z-index: 2;
+  margin-top: 40px;
+  background: rgba(255, 255, 255, 0.9);
+}
+

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Background Section -->
+<div class="hero">
+  <div class="overlay"></div>
+
+  <!-- Text on Background -->
+  <div class="hero-text">
+    <h1>🌦 Weather App</h1>
+    <p>Live weather updates for any city</p>
+  </div>
+
+  <!-- Existing App -->
+  <div class="app">
+    <div class="search">
+      <input type="text" id="cityInput" placeholder="Enter city name">
+      <button onclick="getWeather()">🔍</button>
+    </div>
+
+    <div class="buttons">
+      <button onclick="quickCity('New York')">New York</button>
+      <button onclick="quickCity('London')">London</button>
+      <button onclick="quickCity('Dubai')">Dubai</button>
+      <button onclick="quickCity('Tokyo')">Tokyo</button>
+      <button onclick="quickCity('Mumbai')">Mumbai</button>
+    </div>
+
+    <div id="weatherResult" class="result"></div>
+  </div>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+
+</html>

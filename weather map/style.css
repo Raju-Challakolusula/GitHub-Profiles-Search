@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+}
+
+h2 {
+  padding: 10px;
+}
+
+#map {
+  height: 70vh;
+  width: 100%;
+}
+
+.weather-box {
+  background: #1e293b;
+  padding: 15px;
+  font-size: 18px;
+}
